@@ -1,0 +1,6 @@
+# Data i.e images, exports (tflite), checkpoints (h5)
+downloads/
+data/
+exports/
+results/
+checkpoints/
