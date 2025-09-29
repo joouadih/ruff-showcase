@@ -1,0 +1,18 @@
+==== Dataset Counts ====
+Train: {'nodog': 2436, 'dog': 10467}
+Validation: {'nodog': 522, 'dog': 2243}
+Test: {'nodog': 522, 'dog': 2244}
+
+==== Test Evaluation ====
+Loss: 0.2643
+Accuracy: 0.9035
+
+==== Confusion Matrix ====
+TN: 282, FP: 240, FN: 27, TP: 2217
+
+==== Sample Predictions ====
+n02089973_1106.jpg — Predicted: Dog (0.97) | True: Dog
+n02105641_10648.JPEG — Predicted: Dog (0.93) | True: Dog
+6_81.png — Predicted: No-Dog (0.05) | True: No-Dog
+n02096294_3287.JPEG — Predicted: Dog (0.99) | True: Dog
+5_20.jpg — Predicted: Dog (0.89) | True: No-Dog

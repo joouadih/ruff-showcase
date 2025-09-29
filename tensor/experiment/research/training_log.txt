@@ -1,0 +1,32 @@
+==== Training History ====
+
+Epoch 1: Train Loss=0.3964, Val Loss=0.3280, Train Acc=0.8650, Val Acc=0.9045
+Epoch 2: Train Loss=0.3342, Val Loss=0.3028, Train Acc=0.8927, Val Acc=0.8984
+Epoch 3: Train Loss=0.3181, Val Loss=0.2927, Train Acc=0.8952, Val Acc=0.9013
+Epoch 4: Train Loss=0.3067, Val Loss=0.3074, Train Acc=0.9005, Val Acc=0.8911
+Epoch 5: Train Loss=0.3028, Val Loss=0.2847, Train Acc=0.8992, Val Acc=0.9056
+Epoch 6: Train Loss=0.2961, Val Loss=0.2942, Train Acc=0.9038, Val Acc=0.9067
+Epoch 7: Train Loss=0.2932, Val Loss=0.2728, Train Acc=0.9026, Val Acc=0.9092
+Epoch 8: Train Loss=0.2908, Val Loss=0.2754, Train Acc=0.9035, Val Acc=0.9078
+Epoch 9: Train Loss=0.2849, Val Loss=0.2729, Train Acc=0.9028, Val Acc=0.9078
+Epoch 10: Train Loss=0.2829, Val Loss=0.2817, Train Acc=0.9023, Val Acc=0.9031
+Epoch 11: Train Loss=0.2823, Val Loss=0.2644, Train Acc=0.9033, Val Acc=0.9085
+Epoch 12: Train Loss=0.2828, Val Loss=0.3024, Train Acc=0.9013, Val Acc=0.8904
+Epoch 13: Train Loss=0.2769, Val Loss=0.2960, Train Acc=0.9035, Val Acc=0.8933
+Epoch 14: Train Loss=0.2823, Val Loss=0.2897, Train Acc=0.9027, Val Acc=0.9081
+Epoch 15: Train Loss=0.2803, Val Loss=0.2748, Train Acc=0.9037, Val Acc=0.9063
+Epoch 16: Train Loss=0.2794, Val Loss=0.2634, Train Acc=0.9034, Val Acc=0.9085
+Epoch 17: Train Loss=0.2806, Val Loss=0.2595, Train Acc=0.9035, Val Acc=0.9099
+Epoch 18: Train Loss=0.2773, Val Loss=0.2595, Train Acc=0.9041, Val Acc=0.9071
+Epoch 19: Train Loss=0.2754, Val Loss=0.2581, Train Acc=0.9057, Val Acc=0.9110
+Epoch 20: Train Loss=0.2719, Val Loss=0.2622, Train Acc=0.9050, Val Acc=0.9121
+Epoch 21: Train Loss=0.2755, Val Loss=0.2564, Train Acc=0.9056, Val Acc=0.9099
+Epoch 22: Train Loss=0.2683, Val Loss=0.2584, Train Acc=0.9049, Val Acc=0.9107
+Epoch 23: Train Loss=0.2736, Val Loss=0.2565, Train Acc=0.9040, Val Acc=0.9085
+Epoch 24: Train Loss=0.2759, Val Loss=0.2643, Train Acc=0.9033, Val Acc=0.9067
+Epoch 25: Train Loss=0.2697, Val Loss=0.2636, Train Acc=0.9061, Val Acc=0.9110
+Epoch 26: Train Loss=0.2701, Val Loss=0.2556, Train Acc=0.9039, Val Acc=0.9136
+Epoch 27: Train Loss=0.2671, Val Loss=0.2647, Train Acc=0.9059, Val Acc=0.9121
+Epoch 28: Train Loss=0.2698, Val Loss=0.2549, Train Acc=0.9051, Val Acc=0.9118
+Epoch 29: Train Loss=0.2679, Val Loss=0.2711, Train Acc=0.9054, Val Acc=0.9081
+Epoch 30: Train Loss=0.2688, Val Loss=0.2561, Train Acc=0.9084, Val Acc=0.9114
